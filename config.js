@@ -1,2 +1,5 @@
-// Nur öffentliche Publishable/anon-Schlüssel verwenden, KEIN service_role/secret!
-window.FAMILIENHUB_CONFIG = { url: '', key: '' };
+
+window.FAMILIENHUB_CONFIG = {
+  url: 'https://nkmvxwvgoyhalpbgeyyu.supabase.co',
+  key: 'HIER_DEINEN_PUBLISHABLE_KEY_EINFUEGEN'
+};
