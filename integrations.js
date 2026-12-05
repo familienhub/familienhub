@@ -1,5 +1,5 @@
 
 window.FAMILIENHUB_INTEGRATIONS = {
   pushPublicKey: 'HIER_DEINEN_OEFFENTLICHEN_SCHLUESSEL_EINFUEGEN',
-  googleClientId: ''
+  googleClientId: 'cufz6iErwaQA2A_dhn5EZMIgbuCRFzfyqq2EMTvxKdU'
 };
